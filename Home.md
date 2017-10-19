@@ -7,12 +7,16 @@ Some notes to help getting started with mining...
 
 ## Installing drivers
 
-There is a repository for proprietary Nvidia drivers:
+Update your system:
 
 ```
 sudo apt-get update -y && sudo apt-get upgrade -y
 sudo apt-get install -y linux-headers-$(uname -r)
+```
 
+Then install proprietary Nvidia drivers through a non-official repository:
+
+```
 sudo apt-add-repository ppa:graphics-drivers/ppa
 sudo apt update
 sudo apt install -y \
@@ -25,7 +29,10 @@ Check your driver installation:
 
 ```
 nvidia-smi
+
+clinfo
 ```
+Both commands should return information about your card.
 
 ## Online wallet
 
