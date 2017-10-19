@@ -13,7 +13,7 @@ The simplest way to have a wallet in any cruptocurrency is to open an account on
 
 http://cryptopia.co.nz/
 
-In the balance section you can look for your coin. Once you coin found, you caun click on the deposit button (green download icon) to claim an address on which you will be able to send your coins.
+In the balance section you can look for your coin type. Once you coin type found, you can click on the deposit button (green download icon) to claim an address. Then you will use this address when you will mine. The pool you are connected on will store your reward on this wallet.
 
 ## Mining Ethereum
 
@@ -22,6 +22,31 @@ In the balance section you can look for your coin. Once you coin found, you cau
 ## Mining CREA coins
 
 ### Install miner (sgminer)
+
+Grab dependencies:
+
+```
+sudo apt-get update
+sudo apt-get install \
+    libcurl4-openssl-dev \
+    pkg-config \
+    libtool \
+    libncurses5-dev \
+    git \
+    ocl-icd-opencl-dev \
+    dh-autoreconf
+```
+
+```
+2 – Compiling:
+git clone https://projects.owldevelopers.tk/cryptocoin/sgminer-gm
+cd sgminer-gm
+git submodule init
+git submodule update
+autoreconf -i //If not work use ./autogen.sh
+CFLAGS=”-O2 -Wall” ./configure
+make
+```
 
 ### Run
 
