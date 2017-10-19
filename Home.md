@@ -45,6 +45,11 @@ In the balance section you can look for your coin type. Once you coin type foun
 ## Mining Ethereum
 
 
+### Ethereum client (geth)
+
+### Mining
+
+Install ethminer, run the client and start mining.
 
 ## Mining CREA coins
 
