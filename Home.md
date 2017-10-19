@@ -1,7 +1,9 @@
 Some notes to help getting started with mining... 
 
-My OS: Ubuntu 16.04
-My GPU: Nvidia GTX 1080Ti
+## My setup
+
+* OS: Ubuntu 16.04
+* GPU: Nvidia GTX 1080Ti
 
 ## Installing drivers
 
