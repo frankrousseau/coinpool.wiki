@@ -7,6 +7,26 @@ Some notes to help getting started with mining...
 
 ## Installing drivers
 
+There is a repository for proprietary Nvidia drivers:
+
+```
+sudo apt-get update -y && sudo apt-get upgrade -y
+sudo apt-get install -y linux-headers-$(uname -r)
+
+sudo apt-add-repository ppa:graphics-drivers/ppa
+sudo apt update
+sudo apt install -y \
+    nvidia-387 \
+    nvidia-cuda-toolkit \
+    clinfo
+```
+
+Check your driver installation: 
+
+```
+nvidia-smi
+```
+
 ## Online wallet
 
 The simplest way to have a wallet in any cruptocurrency is to open an account on Cryptopia.
@@ -60,15 +80,26 @@ sgminer -k keccakc -o stratum+tcp//stratum.rapidpools.com:3032 -u yourWalletAddr
 
 https://www.creativechain.org/mining-crea-with-keccak/
 
+
 ## Mining Zencash
 
+```
+sudo apt-get update -y && sudo apt-get upgrade -y
+```
 
 ### Install miner (sgminer)
+
+```
+mkdir zen_miner
+cd zen_miner
+wget https://github.com/nanopool/ewbf-miner/releases/download/v0.3.4b/Zec.miner.0.3.4b.Linux.Bin.tar.gz
+tar xvzf Zec.miner.0.3.4b.Linux.Bin.tar.gz
+```
 
 ### Run
 
 ```
-./miner --server eu.zenmine.pro --user yourWallitAddress --port 9009
+./miner --server eu.zenmine.pro --user yourWalletAddress --port 9009
 ```
 
 ### Reference
