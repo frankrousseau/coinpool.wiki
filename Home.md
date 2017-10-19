@@ -34,6 +34,12 @@ clinfo
 ```
 Both commands should return information about your card.
 
+## Find a pool
+
+To make efficient mining, it's better to mine with other people. It makes your rewards more predictable because you share the hash search. When someone find a hash the reward is shared with all the members of the pool. So, even if you don't find anything you can take advantage of the others rewards. 
+
+To join others, you have to find a pool online. Every coins propose a pool list on their website, it's super easy to find one.
+
 ## Online wallet
 
 The simplest way to have a wallet in any cruptocurrency is to open an account on Cryptopia.
