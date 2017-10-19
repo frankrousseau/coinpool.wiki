@@ -1,4 +1,4 @@
-Some notes to help starting with mining... 
+Some notes to help getting started with mining... 
 
 My OS: Ubuntu 16.04
 My GPU: Nvidia GTX 1080Ti
@@ -27,19 +27,23 @@ In the balance section you can look for your coin. Once you coin found, you cau
 sgminer -k keccakc -o stratum+tcp//stratum.rapidpools.com:3032 -u yourWalletAddress -p x
 ```
 
-## Mining Zencash
-
+### Reference
 
 https://www.creativechain.org/mining-crea-with-keccak/
+
+## Mining Zencash
+
 
 ### Install miner (sgminer)
 
 ### Run
 
 ```
-./miner --server eu.zenmine.pro --user yourAddress --port 9009
+./miner --server eu.zenmine.pro --user yourWallitAddress --port 9009
 ```
 
-Reference : https://steemit.com/zencash/@masterdubs/mining-zencash-with-ubuntu-linux-and-gtx-1070
+### Reference
+
+https://steemit.com/zencash/@masterdubs/mining-zencash-with-ubuntu-linux-and-gtx-1070
 
 
