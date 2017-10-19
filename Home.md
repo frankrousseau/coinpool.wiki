@@ -47,6 +47,7 @@ git submodule update
 ./autogen.sh
 CFLAGS=”-O2 -Wall” ./configure
 make
+sudo make install
 ```
 
 ### Run
