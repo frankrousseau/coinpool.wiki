@@ -5,7 +5,7 @@ Some notes to help getting started with mining...
 * OS: Ubuntu 16.04
 * GPU: Nvidia GTX 1080Ti
 
-## Installing drivers
+## Installing graphic card drivers
 
 Update your system:
 
