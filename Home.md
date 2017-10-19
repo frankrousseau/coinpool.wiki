@@ -1,14 +1,45 @@
-Welcome to the coinpool wiki!
+Some notes to help starting with mining... 
+
+My OS: Ubuntu 16.04
+My GPU: Nvidia GTX 1080Ti
+
+## Installing drivers
+
+## Online wallet
+
+The simplest way to have a wallet in any cruptocurrency is to open an account on Cryptopia.
+
+http://cryptopia.co.nz/
+
+In the balance section you can look for your coin. Once you coin found, you caun click on the deposit button (green download icon) to claim an address on which you will be able to send your coins.
+
+## Mining Ethereum
+
+
+
+## Mining CREA coins
+
+### Install miner (sgminer)
+
+### Run
+
+```
+sgminer -k keccakc -o stratum+tcp//stratum.rapidpools.com:3032 -u yourWalletAddress -p x
+```
+
+## Mining Zencash
 
 
 https://www.creativechain.org/mining-crea-with-keccak/
 
-https://cryptopia
+### Install miner (sgminer)
 
-sgminer -k keccakc -o stratum+tcp//stratum.rapidpools.com:3032 -u yourAddress -p x
+### Run
 
-https://steemit.com/zencash/@masterdubs/mining-zencash-with-ubuntu-linux-and-gtx-1070
-
+```
 ./miner --server eu.zenmine.pro --user yourAddress --port 9009
+```
+
+Reference : https://steemit.com/zencash/@masterdubs/mining-zencash-with-ubuntu-linux-and-gtx-1070
 
 
