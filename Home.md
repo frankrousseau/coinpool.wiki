@@ -50,12 +50,44 @@ In the balance section you can look for your coin type. Once you coin type foun
 
 ## Mining Ethereum
 
+First install required softwares:
+
+```
+sudo add-apt-repository ppa:ethereum/ethereum
+sudo sed 's/jessie/vivid/' -i /etc/apt/sources.list.d/ethereum-ethereum-*.list
+sudo apt-get update
+sudo apt-get install ethereum ethminer
+```
 
 ### Ethereum client (geth)
 
-### Mining
+The ethereum client is needed to retriev the blockchain and to create your wallet.
 
-Install ethminer, run the client and start mining.
+You can create you wallet with a simple command:
+
+```
+geth account new
+```
+
+
+
+## Mining
+
+Benchmark your mining:
+
+```
+ethminer -M -G
+```
+
+While the your client is up, start mining!
+
+```
+ethminer -G -F http://poolurl/0x<YOUR_WALLET_ADDRESS> --farm-recheck 200
+```
+
+### Reference
+
+https://www.meebey.net/posts/ethereum_gpu_mining_on_linux_howto/
 
 ## Mining CREA coins
 
