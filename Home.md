@@ -37,13 +37,14 @@ sudo apt-get install \
     dh-autoreconf
 ```
 
+Then build SG Miner:
+
 ```
-2 – Compiling:
 git clone https://projects.owldevelopers.tk/cryptocoin/sgminer-gm
 cd sgminer-gm
 git submodule init
 git submodule update
-autoreconf -i //If not work use ./autogen.sh
+./autogen.sh
 CFLAGS=”-O2 -Wall” ./configure
 make
 ```
