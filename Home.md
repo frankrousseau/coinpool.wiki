@@ -166,4 +166,6 @@ tar xvzf Zec.miner.0.3.4b.Linux.Bin.tar.gz
 
 https://steemit.com/zencash/@masterdubs/mining-zencash-with-ubuntu-linux-and-gtx-1070
 
+### Running your own pool
 
+https://github.com/sammy007/open-ethereum-pool
