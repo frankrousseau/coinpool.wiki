@@ -56,7 +56,7 @@ First install required softwares:
 sudo add-apt-repository ppa:ethereum/ethereum
 sudo sed 's/jessie/vivid/' -i /etc/apt/sources.list.d/ethereum-ethereum-*.list
 sudo apt-get update
-sudo apt-get install ethereum ethminer
+sudo apt-get install ethereum
 ```
 
 ### Ethereum client (geth)
@@ -73,16 +73,26 @@ geth account new
 
 ## Mining
 
-Benchmark your mining:
+Download the right ethminer binary (not the one from PPA). For this go to this URL:
+
+https://github.com/ethereum-mining/ethminer/releases
+
+If you want to benchmark your mining, you can type:
 
 ```
 ethminer -M -G
 ```
 
-While the your client is up, start mining!
+Start the eth client to keep the blockchain synchronized:
 
 ```
-ethminer -G -F http://poolurl/0x<YOUR_WALLET_ADDRESS> --farm-recheck 200
+geth --rpc
+```
+
+While the eth client is up, choose a pool and start mining:
+
+```
+./ethminer  --farm-recheck 200 -G -S eu1.ethermine.org:4444 -FS us1.ethermine.org:4444 -O 0xYourWalletAddress
 ```
 
 ### Reference
